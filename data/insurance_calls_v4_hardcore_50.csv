@@ -1,0 +1,2951 @@
+call_id,call_text,about,outcome
+1,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 1 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,saved
+2,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 2 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,lost
+3,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 3 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",price objection vs competitor,partial_save
+4,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 4 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,cancelled
+5,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 5 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,saved
+6,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 6 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,saved
+7,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 7 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,lost
+8,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 8 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,partial_save
+9,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 9 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,cancelled
+10,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 10 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,cancelled
+11,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 11 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,saved
+12,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 12 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,cancelled
+13,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 13 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,cancelled
+14,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 14 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,lost
+15,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 15 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,saved
+16,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 16 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",price objection vs competitor,partial_save
+17,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 17 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,saved
+18,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 18 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,saved
+19,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 19 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,partial_save
+20,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 20 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,cancelled
+21,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 21 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,lost
+22,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 22 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,saved
+23,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 23 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,cancelled
+24,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 24 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,lost
+25,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 25 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,lost
+26,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 26 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,partial_save
+27,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 27 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,saved
+28,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 28 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,saved
+29,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 29 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,saved
+30,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 30 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,saved
+31,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 31 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,lost
+32,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 32 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,saved
+33,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 33 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,lost
+34,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 34 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",cancellation attempt retention ladder,cancelled
+35,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 35 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,lost
+36,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 36 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,cancelled
+37,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 37 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",price objection vs competitor,saved
+38,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 38 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,cancelled
+39,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 39 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,cancelled
+40,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 40 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",price objection vs competitor,cancelled
+41,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 41 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",price objection vs competitor,cancelled
+42,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 42 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,cancelled
+43,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 43 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",price objection vs competitor,lost
+44,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 44 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,partial_save
+45,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 45 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,partial_save
+46,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 46 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,partial_save
+47,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 47 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,cancelled
+48,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 48 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",renewal increase angry client,lost
+49,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 49 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",policy confusion billing issue,cancelled
+50,"[00:00] Agent: Thank you for calling Sunshine Insurance, this is Amanda speaking. This call may be recorded. How can I help you today?
+[00:06] Client: yeah hi... so I'm looking at my renewal and honestly I'm not understanding how you guys think this is okay
+[00:12] Agent: I'm sorry to hear that, let me take a look for you. Can I get your name please?
+[00:16] Client: it's customer 50 but listen this is like my third call about this and nobody is giving me a straight answer
+[00:23] Agent: I understand that must be frustrating, I'll do my best to clarify everything
+[00:28] Client: yeah because right now I'm about ready to just cancel and move everything
+[00:33] Agent: I understand, let me pull up your account
+[00:36] (typing... pause)
+[00:48] Agent: alright I do see your policy here, and I see the renewal increase you're referring to
+[00:54] Client: yeah it jumped like 30-40% and nothing changed
+[01:00] Agent: there are several factors including statewide rate changes and risk adjustments
+[01:06] Client: that's what the last person said, that doesn't explain anything
+[01:10] Agent: I understand, let me break it down more clearly
+[01:14] Client: please do
+[01:17] Agent: part of the increase is market-wide, part is your coverage level, and part is underwriting changes
+[01:23] Client: so basically I'm just paying more because you decided so
+[01:27] Agent: I understand it feels that way
+[01:30] Client: yeah because it is that way
+[01:33] Agent: let me check if we can reduce this for you
+[01:36] (pause)
+[01:48] Agent: I see your roof info might not be updated, have you replaced it recently?
+[01:53] Client: yeah last year actually, nobody asked me about that
+[01:58] Agent: that could help reduce the premium, let me recalculate
+[02:02] (typing)
+[02:15] Agent: okay that brings it down a bit
+[02:18] Client: how much is ""a bit""
+[02:21] Agent: around 200 dollars less annually
+[02:25] Client: that's not enough
+[02:28] Agent: I understand, let me check additional options
+[02:32] Client: yeah because I already have another quote that's lower
+[02:36] Agent: do you know how much lower?
+[02:39] Client: about 400-500 less
+[02:42] Agent: okay let me check retention options
+[02:45] (hold music ~12 sec)
+[03:00] Agent: thank you for waiting, I do have a retention discount available
+[03:05] Client: okay... how much
+[03:08] Agent: I can bring it closer to your previous rate
+[03:12] Client: why wasn't that offered before?
+[03:15] Agent: these options require approval
+[03:18] Client: convenient
+[03:21] Agent: I understand
+[03:24] Client: what if I still want to cancel?
+[03:27] Agent: I can process cancellation, but I want to make sure you see all options first
+[03:32] Client: depends on the number
+[03:35] Agent: after discount it would be about 10-15% lower than current renewal
+[03:40] Client: hmm...
+[03:44] Agent: and we can review again next cycle
+[03:47] Client: I don't like surprises
+[03:50] Agent: completely understandable
+[03:54] Client: alright... apply it for now
+[03:58] Agent: okay processing
+[04:05] (typing)
+[04:12] Agent: done, updated policy is active
+[04:16] Client: alright... I'll keep it for now but I'm still shopping around
+[04:21] Agent: that's completely fine
+[04:24] Client: just make sure notes are there about this call
+[04:27] Agent: yes everything is documented
+[04:30] Client: okay thanks
+[04:33] Agent: thank you for calling",multi-call frustrated client,saved

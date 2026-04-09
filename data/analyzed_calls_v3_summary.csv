@@ -1,0 +1,29 @@
+﻿metric,value
+total_calls,100.0
+avg_conversion_probability,40.0
+saved_pct,0.0
+lost_pct,0.0
+partial_pct,100.0
+cancelled_pct,0.0
+high_risk_pct,100.0
+price_objection_pct,100.0
+outcome_count::partial,100.0
+risk_count::high,100.0
+top_issue::High premium increase,35.0
+top_issue::Policy price increase,20.0
+top_issue::Unexplained premium increase,20.0
+top_issue::High renewal premium increase,10.0
+"top_issue::High premium, previous frustration",7.0
+top_issue::High renewal premium,4.0
+"top_issue::High premium, perceived overcharge",2.0
+"top_issue::High premium, no value",2.0
+"top_intent::Reduce premium, avoid cancellation",53.0
+top_intent::Cancel due to price increase,14.0
+top_intent::Frustrated about renewal increase,8.0
+"top_intent::Understand renewal increase, consider cancelling",8.0
+"top_intent::Understand renewal, reduce premium",4.0
+top_intent::Cancel policy due to price,4.0
+top_intent::Cancel policy due to price increase,2.0
+top_intent::Frustrated about renewal price increase,2.0
+"top_intent::Frustrated about renewal increase, considering cancellation",1.0
+"top_intent::Understand renewal, consider cancelling",1.0

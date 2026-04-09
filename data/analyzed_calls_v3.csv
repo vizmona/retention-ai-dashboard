@@ -1,0 +1,101 @@
+﻿call_id,outcome,risk_level,price_objection_flag,customer_intent,main_issue,conversion_probability
+1,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+2,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+3,partial,high,yes,Cancel due to price increase,Policy price increase,40
+4,partial,high,yes,Cancel due to price increase,Policy price increase,40
+5,partial,high,yes,"Reduce premium, avoid cancellation","High premium, perceived overcharge",40
+6,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+7,partial,high,yes,Cancel policy due to price increase,High premium increase,40
+8,partial,high,yes,"Reduce premium, avoid cancellation",Unexplained premium increase,40
+9,partial,high,yes,"Understand renewal, reduce premium",Unexplained premium increase,40
+10,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+11,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+12,partial,high,yes,"Reduce premium, avoid cancellation","High premium, perceived overcharge",40
+13,partial,high,yes,Frustrated about renewal increase,Unexplained premium increase,40
+14,partial,high,yes,"Understand renewal increase, consider cancelling",Policy price increase,40
+15,partial,high,yes,Cancel due to price increase,Policy price increase,40
+16,partial,high,yes,Cancel policy due to price increase,High premium increase,40
+17,partial,high,yes,Cancel due to price increase,Policy price increase,40
+18,partial,high,yes,Cancel due to price increase,Policy price increase,40
+19,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+20,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium,40
+21,partial,high,yes,"Reduce premium, avoid cancellation","High premium, previous frustration",40
+22,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+23,partial,high,yes,"Understand renewal increase, consider cancelling",Unexplained premium increase,40
+24,partial,high,yes,"Frustrated about renewal increase, considering cancellation",Policy price increase,40
+25,partial,high,yes,Cancel due to price increase,Policy price increase,40
+26,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+27,partial,high,yes,Frustrated about renewal price increase,Policy price increase,40
+28,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+29,partial,high,yes,Cancel policy due to price,High premium increase,40
+30,partial,high,yes,"Reduce premium, avoid cancellation","High premium, previous frustration",40
+31,partial,high,yes,"Reduce premium, avoid cancellation",Unexplained premium increase,40
+32,partial,high,yes,"Reduce premium, avoid cancellation",Policy price increase,40
+33,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+34,partial,high,yes,"Reduce premium, avoid cancellation",Unexplained premium increase,40
+35,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+36,partial,high,yes,"Understand renewal increase, consider cancelling",Unexplained premium increase,40
+37,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+38,partial,high,yes,"Understand renewal increase, consider cancelling",Unexplained premium increase,40
+39,partial,high,yes,"Understand renewal increase, consider cancelling",Unexplained premium increase,40
+40,partial,high,yes,"Understand renewal increase, consider cancelling",Unexplained premium increase,40
+41,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+42,partial,high,yes,"Reduce premium, avoid cancellation",Unexplained premium increase,40
+43,partial,high,yes,"Reduce premium, avoid cancellation","High premium, previous frustration",40
+44,partial,high,yes,Cancel due to price increase,High premium increase,40
+45,partial,high,yes,Frustrated about renewal increase,Policy price increase,40
+46,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+47,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+48,partial,high,yes,"Reduce premium, avoid cancellation","High premium, previous frustration",40
+49,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+50,partial,high,yes,Frustrated about renewal increase,Unexplained premium increase,40
+51,partial,high,yes,Cancel due to price increase,High premium increase,40
+52,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+53,partial,high,yes,"Reduce premium, avoid cancellation","High premium, no value",40
+54,partial,high,yes,"Reduce premium, avoid cancellation",Unexplained premium increase,40
+55,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+56,partial,high,yes,"Understand renewal increase, consider cancelling",Unexplained premium increase,40
+57,partial,high,yes,Cancel due to price increase,Policy price increase,40
+58,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium,40
+59,partial,high,yes,"Understand renewal, reduce premium",Unexplained premium increase,40
+60,partial,high,yes,Cancel policy due to price,High premium increase,40
+61,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+62,partial,high,yes,"Reduce premium, avoid cancellation","High premium, previous frustration",40
+63,partial,high,yes,"Understand renewal, consider cancelling",Unexplained premium increase,40
+64,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+65,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+66,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+67,partial,high,yes,Reduce renewal premium,High premium increase,40
+68,partial,high,yes,Cancel due to price increase,High premium increase,40
+69,partial,high,yes,"Reduce premium, avoid cancellation","High premium, previous frustration",40
+70,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+71,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+72,partial,high,yes,Frustrated about renewal increase,Policy price increase,40
+73,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+74,partial,high,yes,Frustrated about renewal increase,Policy price increase,40
+75,partial,high,yes,Cancel due to price increase,"High premium, no value",40
+76,partial,high,yes,"Reduce premium, avoid cancellation","High premium, previous frustration",40
+77,partial,high,yes,Cancel due to price increase,High premium increase,40
+78,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+79,partial,high,yes,"Understand renewal, reduce premium",Unexplained premium increase,40
+80,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+81,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+82,partial,high,yes,Cancel due to price increase,Policy price increase,40
+83,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+84,partial,high,yes,Cancel policy due to price,High premium increase,40
+85,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium,40
+86,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium increase,40
+87,partial,high,yes,Frustrated about renewal price increase,Unexplained premium increase,40
+88,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+89,partial,high,yes,"Reduce premium, avoid cancellation",High renewal premium,40
+90,partial,high,yes,Cancel policy due to price,High premium increase,40
+91,partial,high,yes,"Understand renewal, reduce premium",High premium increase,40
+92,partial,high,yes,Frustrated about renewal increase,Policy price increase,40
+93,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40
+94,partial,high,yes,"Address renewal increase, consider cancelling",Unexplained premium increase,40
+95,partial,high,yes,"Address renewal increase, avoid cancellation",Policy price increase,40
+96,partial,high,yes,Cancel due to price increase,Policy price increase,40
+97,partial,high,yes,"Understand renewal increase, consider cancelling",Unexplained premium increase,40
+98,partial,high,yes,Frustrated about renewal increase,Policy price increase,40
+99,partial,high,yes,Frustrated about renewal increase,Policy price increase,40
+100,partial,high,yes,"Reduce premium, avoid cancellation",High premium increase,40

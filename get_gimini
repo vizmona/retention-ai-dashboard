@@ -1,0 +1,93 @@
+import google.genai as genai
+import pandas as pd
+import json
+import time
+
+# ========================
+# INIT
+# ========================
+client = genai.Client()
+
+MODEL = "gemini-1.5-flash"   # можно и 2.5-flash
+INPUT = "insurance_calls_v5_elite_100.csv"
+OUTPUT = "analyzed_calls.csv"
+
+# ========================
+# PROMPT
+# ========================
+SYSTEM_PROMPT = """
+You analyze real insurance sales calls.
+
+Return ONLY JSON:
+
+{
+  "outcome": "saved|lost|partial|cancelled",
+  "customer_intent": "",
+  "main_issue": "",
+  "customer_emotion": "",
+  "key_objections": [],
+  "agent_mistakes": [],
+  "what_agent_did_well": [],
+  "missed_opportunities": [],
+  "improvement_suggestions": [],
+  "conversion_probability": 0
+}
+
+Be critical. Focus on money impact.
+No explanation. Only JSON.
+"""
+
+# ========================
+# HELPER
+# ========================
+def extract_json(text):
+    try:
+        return json.loads(text)
+    except:
+        start = text.find("{")
+        end = text.rfind("}")
+        return json.loads(text[start:end+1])
+
+def analyze(text):
+    response = client.models.generate_content(
+        model=MODEL,
+        contents=f"{SYSTEM_PROMPT}\n\nCALL:\n{text}"
+    )
+    return extract_json(response.text)
+
+# ========================
+# MAIN
+# ========================
+df = pd.read_csv(INPUT)
+
+results = []
+
+for i, row in df.iterrows():
+    print(f"Processing {i+1}/{len(df)}")
+
+    try:
+        res = analyze(row["call_text"])
+
+        results.append({
+            "call_id": row["call_id"],
+            "outcome": res.get("outcome"),
+            "intent": res.get("customer_intent"),
+            "issue": res.get("main_issue"),
+            "emotion": res.get("customer_emotion"),
+            "mistakes": " | ".join(res.get("agent_mistakes", [])),
+            "improvements": " | ".join(res.get("improvement_suggestions", [])),
+            "prob": res.get("conversion_probability")
+        })
+
+    except Exception as e:
+        results.append({
+            "call_id": row["call_id"],
+            "error": str(e)
+        })
+
+    time.sleep(0.5)
+
+# SAVE
+pd.DataFrame(results).to_csv(OUTPUT, index=False)
+
+print("DONE")
